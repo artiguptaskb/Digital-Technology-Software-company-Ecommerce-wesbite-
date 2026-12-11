@@ -24,15 +24,15 @@ This project demonstrates practical experience in frontend development, PHP prog
 
 ### Homepage
 
-![Homepage Preview](screenshot/homepage.png)
+![Homepage Preview](screenshot/dtci.jpg)
 
 ### Services and Products
 
-![Services Preview](screenshot/services.png)
+![Services Preview](screenshot/services.jpg)
 
 ### Contact Page
 
-![Contact Page Preview](screenshot/contact.png)
+![Contact Page Preview](screenshot/contactus.jpg)
 
 *Add actual screenshots to the screenshot folder and update the image paths if your filenames differ.*
 
